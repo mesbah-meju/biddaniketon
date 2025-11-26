@@ -68,7 +68,6 @@ application/config/production/
 *.key
 *.pem
 secrets/
-application/third_party/firebase_notification_key.json
-application/libraries/Paymongo.php
-application/libraries/Langconvert.php
+# Note: firebase_notification_key.json, Paymongo.php, and Langconvert.php 
+# are included with placeholder values - replace with actual credentials in production
 
