@@ -68,4 +68,7 @@ application/config/production/
 *.key
 *.pem
 secrets/
+application/third_party/firebase_notification_key.json
+application/libraries/Paymongo.php
+application/libraries/Langconvert.php
 
