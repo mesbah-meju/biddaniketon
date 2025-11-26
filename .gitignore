@@ -1,0 +1,71 @@
+# CodeIgniter
+application/config/database.php
+application/config/config.php
+application/logs/*
+application/cache/*
+application/session/*
+!application/logs/index.html
+!application/cache/index.html
+!application/session/index.html
+
+# System
+system/cache/*
+system/logs/*
+!system/cache/index.html
+!system/logs/index.html
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# Temporary files
+temp/*
+uploads/temp/*
+*.tmp
+*.log
+*.cache
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Backup files
+*.bak
+*.backup
+backup/*
+!backup/.gitkeep
+
+# Vendor (if using Composer)
+vendor/
+composer.lock
+
+# Node modules (if any)
+node_modules/
+package-lock.json
+
+# Database
+*.sql
+*.db
+*.sqlite
+
+# Sensitive files
+application/config/production/
+*.key
+*.pem
+secrets/
+
